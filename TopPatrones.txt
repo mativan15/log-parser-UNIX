@@ -1,0 +1,107 @@
+#1: softwareupdated -> 10158
+#2: Safari -> 3780
+#3: App -> 2553
+#4: Package Authoring: error running installation-check script: TypeError: null is not an object (evaluating 'cpuFeatures.split') at x-distribution:///installer-gui-script%5B1%5D/installation-check%5B1%5D/@script -> 1920
+#5: installd -> 1528
+#6: appstoreagent -> 1297
+#7: SUOSULoginCredentialPolicyManager: No update downloaded and prepared. -> 791
+#8: loginwindow -> 736
+#9: +[SUOSULoginCredentialPolicy currentLoginCredentialPolicy] = 0 -> 626
+#10: Failed to get bridge device -> 496
+#11: Progress -> 488
+#12: SUOSUShimController: Armed: 0, with mode: 0, date: (null), updates queued for later: (
+	) -> 260
+#13: SUPreferenceManager: Setting LastRecommendedMajorOSBundleIdentifier = -> 260
+#14: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Evaluating products to determine the latest qualifying MajorOS product -> 260
+#15: SUPreferenceManager: Failed to set object of class: __NSCFConstantString for key: LastRecommendedMajorOSBundleIdentifier with error: Error Domain=SUPreferenceManagerErrorDomain Code=1 "(null)" -> 259
+#16: SUOSUSafariController: No product available, clearing content -> 257
+#17: system_installd -> 227
+#18: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-52107) as qualifying because it is not MSU-based. -> 205
+#19: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-53928) as qualifying because it is not MSU-based. -> 205
+#20: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-92756) as qualifying because it is not MSU-based. -> 205
+#21: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-99065) as qualifying because it is not MSU-based. -> 205
+#22: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-50844) as qualifying because it is not MSU-based. -> 205
+#23: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-22004) as qualifying because it is not MSU-based. -> 205
+#24: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (089-04325) as qualifying because it is not MSU-based. -> 205
+#25: -[SUOSUShimController _registerForBackgroundScanInitiatedNotification:outToken:]_block_invoke: Received a background scan initiated notification: com.apple.softwareupdate.AutoBackgroundScanInitiated -> 189
+#26: -[SUOSUShimController _registerForScanCompletionNotification:outToken:]_block_invoke: Refreshing all available updates on behalf of com.apple.softwareupdate.AutoBackgroundScanFinished notification. -> 189
+#27: External updates: (
+	) -> 183
+#28: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-34000) as qualifying because it is not MSU-based. -> 179
+#29: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-37779) as qualifying because it is not MSU-based. -> 179
+#30: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-33776) as qualifying because it is not MSU-based. -> 179
+#31: SUOSUMobileSoftwareUpdateController: Appending additionalUpdateMetricEventFields: {
+	    AllowBootstrapTokenOnFullSecurity = true;
+	} -> 178
+#32: bootpolicy_mdm_is_managed: 0 -> 165
+#33: On full security mode, allow use of bootstrap token -> 165
+#34: LP is not managed, check security mode to determine if we should use bootstrap token -> 165
+#35: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-recommended update: MSU_UPDATE_25C56_patch_26.2_minor -> 164
+#36: 	majorPrimaryDescriptor: (null) -> 153
+#37: SUOSUMobileSoftwareUpdateController: Scan finished -> 153
+#38: SUOSUMobileSoftwareUpdateController: Setting requestedPMV to nil -> 153
+#39: SUOSUMobileSoftwareUpdateController: Set bridgeOS catalog override to catalogURL default -> 153
+#40: SUOSUMobileSoftwareUpdateController: Starting scan with options: Background=1, MDMInitiated=0, BuddyInitiated=0, requestedPMV=(null), splatOnly=0) -> 151
+#41: nbagent -> 139
+#42: SUOSUServiceDaemon: BackgroundActivity: Perform background scan -> 135
+#43: -[SUOSUServiceDaemon doBackgroundActionsWithCompletion:]_block_invoke: Posting com.apple.softwareupdate.AutoBackgroundScanInitiated notification -> 135
+#44: -[SUOSUManagedServiceDaemon invalidAndRemoveOldDeclarations]_block_invoke: Removed 0 invalid declarations -> 135
+#45: BackgroundActivity: Starting Background Check Activity -> 135
+#46: softwareupdated: Posting com.apple.softwareupdate.AutoBackgroundScanFinished notification -> 135
+#47: BackgroundActions: Automatic check parameters: autoDownload=YES, autoConfigData=YES, autoCriticalInstall=YES -> 135
+#48: int main(int, const char **)_block_invoke_2: Removed old declarations upon successful update -> 135
+#49: SUOSUServiceDaemon: DO MSU BACKGROUND ACTIONS! -> 135
+#50: BackgroundActivity: Starting background download now. -> 135
+#51: BackgroundActivity: Finished Background Check Activity -> 135
+#52: BackgroundActivity: Starting background actions now. -> 135
+#53: MiniSoftwareUpdate: using pinning policy for swdist.apple.com: MacSoftwareUpdate (included with OS) -> 133
+#54: MiniSoftwareUpdate: using pinning policy for swscan.apple.com: MacSoftwareUpdate (included with OS) -> 133
+#55: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (089-71265) as qualifying because it is not MSU-based. -> 132
+#56: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (089-70987) as qualifying because it is not MSU-based. -> 132
+#57: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-37361) as qualifying because it is not MSU-based. -> 132
+#58: -[SUOSUSafariController _selectProductForDisplayFromProducts:]: Skipping non-MSU update: 089-71960 -> 132
+#59: -[SUOSUServiceDaemon doPeriodicActions]: Doing periodic auto update action -> 127
+#60: -[SUOSUServiceDaemon _mobileKeyBagStashStateForUser:]: uid: 501, stashState: 2, result: 0 -> 127
+#61: SUOSUServiceDaemon: Periodic autoupdate action called -> 127
+#62: 	minorPrimaryDescriptor: SUMacControllerDescriptor(UUID:3AE0F358-C078-56F2-8BEC-35DEE63E992B SU:macOS Tahoe 26.2 25C56 (Customer)(SU) SFR:macOS 26.2 25C56 (Customer) BRAIN:25C56 BRIDGEOS:NO((null)) ROSETTA:YES((null)) RECOVERYOS:YES SPLAT:(null)) -> 103
+#63: SUOSUServiceDaemon: Setting availableMobileSoftwareUpdates = (
+	    "<SUOSUProduct: MSU_UPDATE_25C56_patch_26.2_minor>"
+	) -> 103
+#64: SUOSUBackgroundDownloadEvaluator: <SUOSUProduct: MSU_UPDATE_25C56_patch_26.2_minor> is ramped, not downloadable at this time -> 94
+#65: SUOSUServiceDaemon: BackgroundActivity: No products eligible for background download. -> 94
+#66: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-22120) as qualifying because it is not MSU-based. -> 91
+#67: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (093-10756) as qualifying because it is not MSU-based. -> 91
+#68: suhelperd -> 88
+#69: SUOSUShimController: Refreshed available updates; new updates: [089-71960, MSU_UPDATE_25C56_patch_26.2_minor]; new major updates: [093-37361, 089-04325, 093-50844, 093-37779, 089-70987, 093-99065, 093-52107, 093-34000, 089-71265, 093-92756, 093-53928, 093-33776, 093-22004] -> 87
+#70: SUOSUServiceDaemon: Last lock action fired for Updates Available notification. -> 79
+#71: -[SUOSUServiceDaemon _postUpdatesAvailableBSDNotification]: Posting com.apple.SoftwareUpdate.updatesAvailable notification -> 79
+#72: SUOSUShimController: no need to set properties b/c updates didn't change -> 77
+#73: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-87267) as qualifying because it is not MSU-based. -> 58
+#74: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-42293) as qualifying because it is not MSU-based. -> 58
+#75: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-08661) as qualifying because it is not MSU-based. -> 58
+#76: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-33200) as qualifying because it is not MSU-based. -> 58
+#77: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-11327) as qualifying because it is not MSU-based. -> 58
+#78: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (072-83845) as qualifying because it is not MSU-based. -> 58
+#79: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (072-84039) as qualifying because it is not MSU-based. -> 58
+#80: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-42388) as qualifying because it is not MSU-based. -> 58
+#81: SUOSUShimController: Refreshing available updates after startup. -> 58
+#82: Query for available updates: FINISHED -> 58
+#83: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-85709) as qualifying because it is not MSU-based. -> 58
+#84: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-11498) as qualifying because it is not MSU-based. -> 58
+#85: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-44432) as qualifying because it is not MSU-based. -> 58
+#86: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (072-70706) as qualifying because it is not MSU-based. -> 58
+#87: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-01336) as qualifying because it is not MSU-based. -> 58
+#88: -[SUOSUShimController _latestQualifyingMajorOSProduct]: Not considering majorOS update (082-16524) as qualifying because it is not MSU-based. -> 58
+#89: installd: uid=0, euid=0 -> 52
+#90: installd: Starting -> 52
+#91: 	minorPrimaryDescriptor: (null) -> 50
+#92: SUOSUServiceDaemon: Setting availableMobileSoftwareUpdates = (
+	) -> 50
+#93: SUOSNotificationBundleHandler: Should notify? NO (Notification pending=0, bundle exists=0, mdmInitiatedNotificationBundleInstall=0) -> 49
+#94: Got status 200 -> 48
+#95: SUScan: Using catalog https://swscan.apple.com/content/catalogs/others/index-26-15-14-13-12-10.16-10.15-10.14-10.13-10.12-10.11-10.10-10.9-mountainlion-lion-snowleopard-leopard.merged-1.sucatalog.gz -> 48
+#96: Package Authoring: error running installation-check script: TypeError: null is not an object (evaluating 'system.ioregistry.fromPath('IODeviceTree:/rom\@0').version') at x-distribution:///installer-gui-script%5B1%5D/installation-check%5B1%5D/@script -> 48
+#97: JS: 26.1 -> 48
+#98: JS: No bundle at/Applications/SafeView.app -> 48
+#99: Refreshing available updates from scan -> 48
+#100: -[SUOSUShimController _registerForBackgroundScanInitiatedNotification:outToken:]_block_invoke: Received a background scan initiated notification: com.apple.softwareupdate.legacyBackgroundScanInitiated -> 47
